@@ -1,0 +1,6 @@
+{
+  // service settings
+  "name": "web",
+  "hosts": ["a.example.com", "b.example.com",],
+  "url": "http://example.com/a//b",
+}
